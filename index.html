@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個別痩せレシピ付き診断｜齋藤好美</title>
+<meta name="description" content="好きなものを食べながらスッキリ！しかも疲れない！あなただけのレシピをお渡しする「個別痩せレシピ付き診断」。ビバランス未受講の方限定・先着6名、オンライン30分。">
+<style>
+  :root {
+    --mint: #e8708a;
+    --mint-dark: #c4375f;
+    --mint-light: #fdeaee;
+    --mint-pale: #fff4f6;
+    --peach: #cc0e64;
+    --peach-dark: #9f0a4d;
+    --text: #4a3a3f;
+    --muted: #9a8288;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.9;
+    font-size: 16px;
+  }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 56px 0; }
+  h2 {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 24px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0 0 28px;
+    color: var(--mint-dark);
+    letter-spacing: 0.05em;
+  }
+  h2::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    margin: 14px auto 0;
+    background: var(--mint);
+    border-radius: 2px;
+  }
+  .bg-mint { background: var(--mint-light); }
+  .small { font-size: 12px; color: var(--muted); line-height: 1.7; }
+  em { font-style: normal; background: linear-gradient(transparent 60%, #ffe1c4 60%); font-weight: bold; }
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+  /* ボタン */
+  .btn {
+    display: block;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 18px 20px;
+    background: var(--peach);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 999px;
+    box-shadow: 0 6px 0 var(--peach-dark), 0 10px 20px rgba(204, 14, 100, 0.3);
+    transition: transform .15s;
+  }
+  .btn:hover { transform: translateY(2px); }
+  .btn small { display: block; font-size: 12px; font-weight: normal; opacity: .95; }
+
+  /* 画像 */
+  .hero { background: linear-gradient(180deg, var(--mint-light), #fff); text-align: center; padding: 32px 0 48px; }
+  .lp-img { width: 100%; max-width: 520px; margin: 0 auto; border-radius: 20px; box-shadow: 0 10px 30px rgba(232,112,138,.25); }
+  .img-ph {
+    display: none;
+    width: 100%; max-width: 520px; aspect-ratio: 2 / 3;
+    margin: 0 auto; border-radius: 20px;
+    background: var(--mint-light);
+    border: 3px dashed var(--mint);
+    color: var(--mint-dark); font-weight: bold;
+    align-items: center; justify-content: center; text-align: center; padding: 20px;
+  }
+  .info {
+    display: inline-block;
+    text-align: left;
+    background: #fff;
+    border-radius: 14px;
+    padding: 14px 22px;
+    margin: 24px 0 28px;
+    box-shadow: 0 4px 16px rgba(232, 112, 138, 0.15);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  /* リスト */
+  .checks { list-style: none; padding: 0; margin: 0; }
+  .checks li {
+    position: relative;
+    padding: 14px 16px 14px 48px;
+    margin-bottom: 10px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(232, 112, 138, 0.12);
+  }
+  .checks li::before { content: "✔"; position: absolute; left: 16px; top: 14px; color: var(--mint); font-weight: bold; }
+
+  /* 流れ */
+  .steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+  .steps li {
+    counter-increment: s;
+    position: relative;
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px 18px 16px 64px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 10px rgba(232, 112, 138, 0.12);
+  }
+  .steps li::before {
+    content: counter(s);
+    position: absolute; left: 16px; top: 16px;
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--mint); color: #fff; text-align: center; line-height: 34px; font-weight: bold;
+  }
+  .steps b { color: var(--mint-dark); display: block; }
+  .steps span { font-size: 14px; }
+
+  /* 申込み */
+  .offer {
+    background: #fff;
+    border: 3px solid var(--mint);
+    border-radius: 24px;
+    padding: 32px 22px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(232, 112, 138, 0.2);
+  }
+  .offer .label {
+    display: inline-block; background: #f29a3a; color: #fff; font-weight: bold;
+    padding: 4px 18px; border-radius: 999px; font-size: 14px; margin-bottom: 10px;
+  }
+  .price { font-size: 52px; font-weight: bold; color: var(--peach-dark); line-height: 1.2; margin: 0; }
+  .price small { font-size: 18px; }
+  .detail { text-align: left; max-width: 480px; margin: 12px auto 28px; font-size: 16px; }
+  .detail dt { color: var(--mint-dark); font-weight: bold; font-size: 14px; margin-top: 16px; }
+  .detail dd { margin: 2px 0 0; line-height: 1.7; }
+  .detail dd.big { font-size: 22px; font-weight: bold; line-height: 1.5; color: var(--text); }
+  .notice {
+    background: #fff1e6; border-radius: 12px; padding: 14px 18px; margin: 0 auto 24px;
+    max-width: 480px; text-align: left; font-size: 14px; line-height: 1.8;
+  }
+
+  /* 講師 */
+  .profile { display: flex; gap: 24px; align-items: flex-start; }
+  .profile img { width: 200px; height: 260px; object-fit: cover; object-position: top; border-radius: 16px; flex-shrink: 0; }
+  .profile .role { font-size: 13px; color: var(--mint-dark); margin: 0; }
+  .profile h3 { margin: 4px 0 2px; font-size: 26px; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
+  .profile .kana { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+  .books { margin: 28px 0; display: grid; gap: 12px; }
+  .book { background: var(--mint-pale); border-radius: 12px; padding: 14px 18px; font-size: 14px; line-height: 1.7; }
+  .book b { display: block; color: var(--mint-dark); font-size: 15px; }
+  .story p { margin: 0 0 16px; }
+  .result { text-align: center; background: var(--mint-light); border-radius: 16px; padding: 20px; }
+  .result strong { font-size: 20px; color: var(--mint-dark); }
+
+  /* FAQ */
+  details { background: #fff; border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; box-shadow: 0 2px 10px rgba(232, 112, 138, 0.12); }
+  summary { cursor: pointer; font-weight: bold; }
+  details p { margin: 10px 0 0; font-size: 15px; }
+
+  footer { background: var(--mint-dark); color: #ffe3ea; text-align: center; padding: 32px 20px 100px; font-size: 12px; line-height: 1.8; }
+  footer p { margin: 0 0 8px; }
+
+  .sticky {
+    position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.95); box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08); z-index: 10;
+  }
+  .sticky .btn { padding: 14px 20px; font-size: 16px; box-shadow: 0 4px 0 var(--peach-dark); }
+
+  @media (max-width: 560px) {
+    .profile { flex-direction: column; align-items: center; text-align: center; }
+    .price { font-size: 44px; }
+    .detail dd.big { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1. トップ（画像1） -->
+<header class="hero">
+  <div class="wrap">
+    <h1 class="sr-only">個別痩せレシピ付き診断｜好きなものを食べながらスッキリ！しかも疲れない！あなただけのレシピをお渡しします</h1>
+    <img class="lp-img" src="top.png" alt="好きなものを食べながらスッキリ！しかも疲れない！個別痩せレシピ付き診断。あなただけのレシピをお渡しします" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="img-ph">画像1（トップ）準備中<br>top.png を同じフォルダに入れてください</div>
+    <div class="info">
+      <b>先着6名様</b>（ビバランス未受講の方限定）<br>
+      オンライン・おひとり30分／<b style="color:var(--peach-dark)">5,500円</b>
+    </div>
+    <a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">お申込みはこちら<small>先着6名様・5,500円（税込）</small></a>
+  </div>
+</header>
+
+<!-- 2. お悩み（画像2） -->
+<section style="padding:0 0 40px">
+  <div class="wrap">
+    <img class="lp-img" src="nayami.png" alt="こんなお悩みありませんか？ 外食で体重が増える／次の日は絶食してしまう／食べたり食べなかったりの繰り返し／食べすぎて罪悪感がある／年末が近づくと気持ちがザワザワする。そのお悩み、食べ方を見直すと変わるかも！" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="img-ph">画像2（お悩み）準備中<br>nayami.png を同じフォルダに入れてください</div>
+  </div>
+</section>
+
+<!-- 3. 原因（画像3） -->
+<section style="padding:0 0 40px">
+  <div class="wrap">
+    <img class="lp-img" src="genin.png" alt="痩せない原因は、がんばり方にあるかも。食べすぎる、体重が増える、絶食する、の繰り返しは、体が疲れやすく、続けにくい食べ方です。今までと同じことをしていては、未来は変わりません。あなたに合った食べ方を知るだけで変わります。" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="img-ph">画像3（原因）準備中<br>genin.png を同じフォルダに入れてください</div>
+  </div>
+</section>
+
+<!-- 4. 解決・流れ（画像4） -->
+<section style="padding:0 0 40px">
+  <div class="wrap">
+    <img class="lp-img" style="margin-bottom:28px" src="kaiketsu.png" alt="あなただけのレシピで、食べて疲れず痩せやすく。STEP1 事前に普段の食事の写真を1枚送る。STEP2 食事を診断して、痩せやすい食事を解説。STEP3 あなただけの個別痩せレシピをお渡し。おひとり30分・オンライン。" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="img-ph" style="margin-bottom:28px">画像4（解決・流れ）準備中<br>kaiketsu.png を同じフォルダに入れてください</div>
+    <a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">診断を申し込む<small>先着6名様・5,500円（税込）</small></a>
+  </div>
+</section>
+
+<!-- 5. 診断で得られるもの -->
+<section class="bg-mint">
+  <div class="wrap">
+    <h2>診断でお渡しするもの</h2>
+    <ul class="checks">
+      <li>普段の食事（1食分の写真）の診断</li>
+      <li>痩せやすい食事のポイントの解説</li>
+      <li>あなただけの「個別痩せレシピ」</li>
+    </ul>
+    <p class="small" style="margin-top:12px">※効果には個人差があります。</p>
+  </div>
+</section>
+
+<!-- 6. 日程・料金 -->
+<section id="apply">
+  <div class="wrap">
+    <h2>日程・料金</h2>
+    <div class="offer">
+      <span class="label">先着6名様</span>
+      <p class="price">5,500<small>円（税込）</small></p>
+      <dl class="detail">
+        <dt>内容</dt>
+        <dd class="big">個別痩せレシピ付き診断<br>（おひとり30分・オンライン）</dd>
+        <dt>開催日</dt>
+        <dd class="big">11/4(水)・5(木)・6(金)・9(月)・11(水)</dd>
+        <dt>開始時間</dt>
+        <dd class="big">20:00 / 20:40 / 21:20 / 22:00</dd>
+        <dt>対象</dt>
+        <dd>ビバランス未受講の方<br>※BMI19以下の方は、お受けできません。</dd>
+        <dt>お支払い</dt>
+        <dd>銀行振込またはPayPal<br>ご予約から3日以内（診断日が近い場合は前日まで）にお願いします。ご入金の確認をもって、お申し込み完了となります。</dd>
+        <dt>キャンセルについて</dt>
+        <dd>診断日の2日前まで：キャンセル料はかかりません。<br>前日・当日：全額（5,500円）をいただきます。</dd>
+      </dl>
+      <div class="notice">
+        <b>先着6名様です。</b>満枠になり次第、締め切ります。<br>
+        追加募集の際は、あらためてご案内します。
+      </div>
+      <a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">今すぐ申し込む</a>
+      <p class="small" style="margin:16px 0 0">お申し込みされると、齋藤好美からメールマガジンがお手元に届きます。解除は簡単にしていただけます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. お申し込みの流れ -->
+<section class="bg-mint">
+  <div class="wrap">
+    <h2>お申し込みの流れ</h2>
+    <ol class="steps">
+      <li><b>お申し込み</b><span>申込フォームに、お名前・メールアドレスなどを入力します。</span></li>
+      <li><b>日程の予約</b><span>届いたメールの予約ページから、ご希望の日時を選びます。</span></li>
+      <li><b>お支払い</b><span>銀行振込またはPayPal。ご予約から3日以内にお願いします。</span></li>
+      <li><b>事前シートのご記入</b><span>予約完了メールに、事前シートのリンクを載せています。お振込されましたら、普段の食事の写真を1枚つけて、診断日の前日の22時までにご記入ください。</span></li>
+      <li><b>診断当日（オンライン・30分）</b><span>食事を診断して、あなただけの個別痩せレシピをお渡しします。</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 8. 講師 -->
+<section>
+  <div class="wrap">
+    <h2>講師紹介</h2>
+    <div class="profile">
+      <img src="yoshimi.jpg" alt="講師：齋藤好美">
+      <div>
+        <p class="role">食べて痩せやすい食事の専門家<br>ビバランスダイエット協会 代表理事</p>
+        <h3>齋藤 好美</h3>
+        <p class="kana">さいとう よしみ</p>
+        <p style="margin:0;font-size:15px">数多くのダイエットを繰り返し、太っているのに「栄養失調」といわれたことをきっかけに、食べながら健康に痩せやすい食事を始めました。</p>
+      </div>
+    </div>
+
+    <div class="books">
+      <div class="book"><b>『コンビニ３品ダイエット』（栄養士監修）</b>2024年1月10日 かんき出版より</div>
+      <div class="book"><b>『魔法の比率は３：２：１ お弁当箱ダイエット』（医師監修）</b>2026年7月 あさ出版より</div>
+    </div>
+
+    <div class="story">
+      <p>食育にもつながる食事方法で、子供たちに真似されてもいい、子供たちに誇れるダイエットを提唱しています。</p>
+      <p>「美しさと自信を手に入れて、笑顔あふれる最高にハッピーな人生を送ってほしい」という想いから、ビバランスダイエット協会を設立しました。</p>
+    </div>
+    <div class="result">
+      <strong>延べ1,000名以上が受講</strong><br>
+      −3kg〜−12kgの減量を達成した方も
+      <p class="small" style="margin:8px 0 0">※個人の結果であり、効果を保証するものではありません。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section class="bg-mint">
+  <div class="wrap">
+    <h2>よくあるご質問</h2>
+    <details>
+      <summary>ビバランスの講座を受けたことがあっても申し込めますか？</summary>
+      <p>今回は、ビバランス未受講の方限定です。ご了承ください。</p>
+    </details>
+    <details>
+      <summary>どのように受けますか？</summary>
+      <p>オンライン（Zoom）で、おひとり30分です。ご自宅から受けられます。</p>
+    </details>
+    <details>
+      <summary>事前シートでは何を送りますか？</summary>
+      <p>日程のご予約後に届くメールに、事前シートのリンクを載せています。お振込されましたら、普段の食事の写真を1枚、診断日の前日の22時までにお送りください。あわせて、簡単な質問にお答えください。Googleアカウントでのログインが必要です。難しい方はご相談ください。</p>
+    </details>
+    <details>
+      <summary>BMIの条件はありますか？</summary>
+      <p>BMI19以下の方は、お受けできません。ご了承ください。</p>
+    </details>
+    <details>
+      <summary>キャンセルはできますか？</summary>
+      <p>診断日の2日前まではキャンセル料はかかりません。前日・当日のキャンセルは、全額（5,500円）をいただきます。</p>
+    </details>
+    <details>
+      <summary>満席になったらどうなりますか？</summary>
+      <p>先着6名様で締め切ります。追加募集の際は、あらためてご案内します。</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <p>ビバランスダイエット協会　代表理事 齋藤好美</p>
+  <p>※本診断は医療行為ではありません。効果・結果には個人差があります。</p>
+  <p>© Yoshimi Saito</p>
+</footer>
+
+<div class="sticky"><a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">診断を申し込む（先着6名・5,500円）</a></div>
+
+</body>
+</html>
