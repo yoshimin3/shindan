@@ -182,12 +182,15 @@
   /* 講師 */
   .profile { display: flex; gap: 24px; align-items: flex-start; }
   .profile img { width: 200px; height: 260px; object-fit: cover; object-position: top; border-radius: 16px; flex-shrink: 0; }
-  .profile .role { font-size: 13px; color: var(--mint-dark); margin: 0; }
-  .profile h3 { margin: 4px 0 2px; font-size: 26px; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
+  .profile .role { font-size: 19px; font-weight: bold; line-height: 1.5; color: var(--mint-dark); margin: 0; }
+  .profile h3 { margin: 4px 0 2px; font-size: 34px; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
   .profile .kana { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
-  .books { margin: 28px 0; display: grid; gap: 12px; }
+  .profile > div { flex: 1; min-width: 0; }
+  .books { margin: 18px 0 0; display: grid; gap: 12px; text-align: left; }
   .book { background: var(--mint-pale); border-radius: 12px; padding: 14px 18px; font-size: 14px; line-height: 1.7; }
+  .book i { font-style: normal; display: inline-block; }
   .book b { display: block; color: var(--mint-dark); font-size: 15px; }
+  .story { margin-top: 28px; }
   .story p { margin: 0 0 16px; }
   .result { text-align: center; background: var(--mint-light); border-radius: 16px; padding: 20px; }
   .result strong { font-size: 20px; color: var(--mint-dark); }
@@ -208,6 +211,7 @@
 
   @media (max-width: 560px) {
     .profile { flex-direction: column; align-items: center; text-align: center; }
+    .profile > div { flex: none; width: 100%; }
     .price { font-size: 44px; }
     .detail dd.big { font-size: 18px; }
   }
@@ -356,12 +360,11 @@
       <div>
         <p class="role"><span style="display:inline-block">食べながら痩せる</span><span style="display:inline-block">ダイエットの専門家</span></p>
         <h3>齋藤 好美</h3>
+        <div class="books">
+          <div class="book"><b><i>『コンビニ３品ダイエット』</i><i>（栄養部監修）</i></b></div>
+          <div class="book"><b><i>『魔法の比率は３：２：１</i> <i>お弁当箱ダイエット』</i><i>（医師監修）</i></b></div>
+        </div>
       </div>
-    </div>
-
-    <div class="books">
-      <div class="book"><b>『コンビニ３品ダイエット』（栄養部監修）</b></div>
-      <div class="book"><b>『魔法の比率は３：２：１ お弁当箱ダイエット』（医師監修）</b></div>
     </div>
 
     <div class="story">
