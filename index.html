@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>お正月太りリセット痩せレシピ付き診断｜齋藤好美</title>
-<meta name="description" content="好きなものを食べながらリセット！あなただけのレシピをお渡しする「お正月太りリセット痩せレシピ付き診断」。ビバランス未受講の方限定・先着6名、オンライン30分。">
+<title>お正月太りリセット個別メニュー相談会｜齋藤好美</title>
+<meta name="description" content="好きなものを食べながらリセット！その場であなたのリセットメニューを一緒に考える「お正月太りリセット個別メニュー相談会」。ビバランス未受講の方限定・先着6名、オンライン30分。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@600;700&family=Noto+Serif+JP:wght@900&display=swap" rel="stylesheet">
 <style>
   :root {
     --mint: #e8708a;
@@ -125,7 +126,29 @@
     background: var(--mint); color: #fff; text-align: center; line-height: 34px; font-weight: bold;
   }
   .steps b { color: var(--mint-dark); display: block; }
-  .steps span { font-size: 14px; }
+
+  /* 相談会の説明 */
+  .talk { font-family:"Noto Sans JP","Hiragino Sans",sans-serif; font-weight:700; font-size:20px; line-height:1.75; }
+  .talk .wrap { max-width:620px; }
+  .talk p { margin:0 0 22px; }
+  .talk i { font-style:normal; display:inline-block; }
+  .talk h2 { font-family:"Noto Serif JP","Hiragino Mincho ProN",serif; font-weight:900; font-size:34px; line-height:1.45; }
+  .talk .big { font-family:"Noto Serif JP","Hiragino Mincho ProN",serif; font-weight:900; font-size:40px; line-height:1.35; color:var(--peach); text-align:center; margin:0 0 20px; }
+  .talk .key { color:#e0661a; font-size:25px; line-height:1.6; }
+  .talk .mk { background:linear-gradient(transparent 58%,#fff09a 58%); }
+  .talk .center { text-align:center; }
+  .talk .checks li { font-size:20px; line-height:1.6; }
+  .talk li, .steps li, details p { word-break:auto-phrase; }
+  .steps b i { font-style:normal; display:inline-block; }
+  @media (max-width:560px) { .talk .name { font-size:32px; } }
+  .bg-cream { background:#fff8e8; }
+  .todo { list-style:none; padding:0; margin:0 0 26px; }
+  .todo li { display:flex; gap:16px; align-items:center; background:#fff; border-radius:16px; padding:18px 20px; margin-bottom:12px; font-size:24px; line-height:1.45; box-shadow:0 2px 10px rgba(232,112,138,.15); }
+  .todo b { font-family:"Noto Serif JP",serif; font-weight:900; font-size:44px; line-height:1; color:var(--peach); flex-shrink:0; }
+  .todo small { font-size:19px; display:block; color:var(--text); }
+  .nopaper { background:#fff; border:3px solid var(--mint); border-radius:16px; padding:18px 20px; margin:0; text-align:center; }
+  .steps b { font-size:23px; line-height:1.5; }
+  .steps span { font-size:19px; font-weight:600; line-height:1.7; display:block; }
 
   /* 申込み */
   .offer {
@@ -195,8 +218,8 @@
 <!-- 1. トップ（画像1） -->
 <header class="hero">
   <div class="wrap">
-    <h1 class="sr-only">お正月太りリセット痩せレシピ付き診断｜好きなものを食べながらリセット！あなただけのレシピをお渡しします</h1>
-    <img class="lp-img" src="top-oshogatsu-v2.png" alt="好きなものを食べながらリセット！お正月太りリセット痩せレシピ付き診断。あなただけのレシピをお渡しします" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <h1 class="sr-only">お正月太りリセット個別メニュー相談会｜好きなものを食べながらリセット！あなたのリセットメニューを、その場で一緒に考えます</h1>
+    <img class="lp-img" src="top-soudankai-v1.png" alt="好きなものを食べながらリセット！お正月太りリセット個別メニュー相談会" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="img-ph">画像1（トップ）準備中<br>top.png を同じフォルダに入れてください</div>
     <div class="info">
       <b>先着6名様</b>（ビバランス未受講の方限定）<br>
@@ -206,28 +229,73 @@
   </div>
 </header>
 
+<!-- 書き出し -->
+<section class="talk bg-cream">
+  <div class="wrap center">
+    <p class="big">食べすぎた？！</p>
+    <p><i>毎年、年末年始は</i><i>体重が増える</i><br><i>以前より、</i><i>お腹周りが気になる・・・</i></p>
+    <p style="margin:0"><i>そんな方に</i><br><i class="key mk">お正月特別企画を</i><i class="key mk">考えました✨</i></p>
+  </div>
+</section>
+
 <!-- 2. お悩み（画像2） -->
-<section style="padding:0 0 40px">
+<section style="padding:40px 0">
   <div class="wrap">
     <img class="lp-img" src="nayami-oshogatsu-v1.png" alt="こんなお悩みありませんか？ お正月食べ過ぎて太った／そんなに食べてないのに体重が増えた／食べすぎて罪悪感がある／年始年末になると体重が増えて戻らない。そのお悩み、食べ方を見直すと変わるかも！" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="img-ph">画像2（お悩み）準備中<br>nayami.png を同じフォルダに入れてください</div>
   </div>
 </section>
 
+<!-- 当てはまるもの -->
+<section class="talk bg-mint">
+  <div class="wrap">
+    <ul class="checks">
+      <li><i>いち早くお正月太りを</i><i>解消したい</i></li>
+      <li>食べなくても元に戻らない</li>
+      <li>健康診断の結果が気になる</li>
+      <li>それほど食べてないのに太る</li>
+      <li>なかなか痩せない</li>
+      <li>寝ても疲れが取れない</li>
+      <li><i>食後の甘いものが</i><i>やめられない</i></li>
+      <li><i>お腹周りが気になって</i><i>上着が手放せない</i></li>
+      <li>体脂肪が気になる</li>
+      <li>体重より体型が変わってきた</li>
+    </ul>
+    <p class="center" style="margin:28px 0 0"><i class="key mk">何か1つでも</i><i class="key mk">当てはまるのであれば、</i><br><i>お役に立てると思います。</i></p>
+  </div>
+</section>
+
 <!-- 3. 原因（画像3） -->
-<section style="padding:0 0 40px">
+<section style="padding:40px 0">
   <div class="wrap">
     <img class="lp-img" src="genin-oshogatsu-v1.png" alt="痩せない原因は、がんばり方にあるかも。食べすぎる、体重が増える、絶食する。この繰り返しはかえって痩せにくくなります。今までと同じことをしていては、未来は変わりません。あなたに合った食べ方を知るだけで変わります" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="img-ph">画像3（原因）準備中<br>genin.png を同じフォルダに入れてください</div>
   </div>
 </section>
 
-<!-- 4. 解決・流れ（画像4） -->
-<section style="padding:0 0 40px">
+<!-- 相談会の内容 -->
+<section class="talk bg-cream">
   <div class="wrap">
-    <img class="lp-img" style="margin-bottom:28px" src="kaiketsu-oshogatsu-v1.png" alt="お正月太りをリセットするあなたのレシピ。STEP1 事前アンケートに答える。STEP2 個別相談で悩みをお聞きする。STEP3 相談後レシピをお渡し。おひとり30分オンラインでお受け取りいただけます" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <p class="center" style="margin-bottom:10px"><i>この度</i> <i class="key">初めての企画！</i></p>
+    <p class="big name"><i>お正月太りリセット</i><br><i>個別メニュー相談会</i></p>
+    <p class="center"><i>開催します✨</i><br><i>ビバランスダイエット</i><i>未受講の方に限ります💓</i></p>
+    <h2 style="margin-top:44px"><i>相談会で</i><i>おこなうこと</i></h2>
+    <p class="center"><i>事前シートを</i><i>ご記入いただき、</i><br><i class="mk">その場で一緒に考えます。</i></p>
+    <ul class="todo">
+      <li><b>1</b><span>痩せない原因</span></li>
+      <li><b>2</b><span>リセットに必要な食事<small>1食のメニュー</small></span></li>
+      <li><b>3</b><span>3ヶ月後の目標</span></li>
+    </ul>
+    <p class="nopaper"><i>資料をお渡しするものでは</i><i>ありません。</i></p>
+  </div>
+</section>
+
+<!-- 4. 解決・流れ（画像4） -->
+<section style="padding:40px 0">
+  <div class="wrap">
+    <img class="lp-img" style="margin-bottom:28px" src="kaiketsu-soudankai-v1.png" alt="お正月太りをリセットするあなたのメニュー。STEP1 事前シートに記入する。STEP2 面談で悩みをお聞きする。STEP3 リセットメニューを一緒に相談。おひとり30分オンラインで面談します" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="img-ph" style="margin-bottom:28px">画像4（解決・流れ）準備中<br>kaiketsu.png を同じフォルダに入れてください</div>
-    <a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">診断を申し込む<small>先着6名様・3,300円（税込）</small></a>
+    <a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">相談会に申し込む<small>先着6名様・3,300円（税込）</small></a>
   </div>
 </section>
 
@@ -242,7 +310,7 @@
       <p class="price">3,300<small>円（税込）</small></p>
       <dl class="detail">
         <dt>内容</dt>
-        <dd class="big"><span style="display:inline-block">お正月太りリセット</span><span style="display:inline-block">痩せレシピ付き診断</span><br>（おひとり30分・オンライン）</dd>
+        <dd class="big"><span style="display:inline-block">お正月太りリセット</span><span style="display:inline-block">個別メニュー相談会</span><br>（おひとり30分・オンライン）</dd>
         <dt>日程（開始時間）</dt>
         <dd class="days">
           <b>1/13(水)</b><span><i>19:30 / 20:00 /</i> <i>20:30 / 21:00</i></span>
@@ -254,7 +322,7 @@
         <dt>お支払い</dt>
         <dd>銀行振込またはPayPal<br>お申し込みから3日以内に、必ずお願いします。ご入金の確認をもって、お申し込み完了となります。</dd>
         <dt>キャンセルについて</dt>
-        <dd>診断日の2日前まで：キャンセル料はかかりません。<br>前日・当日：全額（3,300円）をいただきます。</dd>
+        <dd>相談日の2日前まで：キャンセル料はかかりません。<br>前日・当日：全額（3,300円）をいただきます。</dd>
       </dl>
       <div class="notice">
         <b>先着6名様です。</b>満枠になり次第、締め切ります。<br>
@@ -272,10 +340,8 @@
     <h2>お申し込みの流れ</h2>
     <ol class="steps">
       <li><b>お申し込み</b><span>申込フォームに、お名前・メールアドレスなどを入力します。</span></li>
-      <li><b>日程の予約</b><span>届いたメールの予約ページから、ご希望の日時を選びます。</span></li>
-      <li><b>お支払い</b><span>銀行振込またはPayPal。お申し込みから3日以内に、必ずお願いします。</span></li>
-      <li><b>事前シートのご記入</b><span>予約完了メールに、事前シートのリンクを載せています。お振込されましたら、診断日の前日の22時までにご記入ください。</span></li>
-      <li><b>診断当日（オンライン・30分）</b><span>食事を診断して、あなただけの個別痩せレシピをお渡しします。</span></li>
+      <li><b><i>お振り込みと、</i><i>日程えらび</i></b><span>届いたメールから、お支払い（銀行振込またはPayPal）と、日程の予約をします。お支払いは、お申し込みから3日以内に、必ずお願いします。</span><span>予約完了メールに、事前シートのリンクを載せています。相談日の前日の22時までにご記入ください。</span></li>
+      <li><b><i>面談</i><i>（オンライン・30分）</i></b><span>事前シートをもとに、その場であなたのリセットメニューを一緒に考えます。</span></li>
     </ol>
   </div>
 </section>
@@ -325,7 +391,11 @@
     </details>
     <details>
       <summary>事前シートは、いつ記入しますか？</summary>
-      <p>日程のご予約後に届くメールに、事前シートのリンクを載せています。お振込されましたら、診断日の前日の22時までに、簡単な質問にお答えください。</p>
+      <p>日程のご予約後に届くメールに、事前シートのリンクを載せています。お振込されましたら、相談日の前日の22時までに、簡単な質問にお答えください。</p>
+    </details>
+    <details>
+      <summary>レシピや資料はもらえますか？</summary>
+      <p>資料をお渡しするものではありません。面談のその場で、1食のメニューを一緒に考えます。</p>
     </details>
     <details>
       <summary>BMIの条件はありますか？</summary>
@@ -333,7 +403,7 @@
     </details>
     <details>
       <summary>キャンセルはできますか？</summary>
-      <p>診断日の2日前まではキャンセル料はかかりません。前日・当日のキャンセルは、全額（3,300円）をいただきます。</p>
+      <p>相談日の2日前まではキャンセル料はかかりません。前日・当日のキャンセルは、全額（3,300円）をいただきます。</p>
     </details>
     <details>
       <summary>満席になったらどうなりますか？</summary>
@@ -344,11 +414,11 @@
 
 <footer>
   <p>ビバランスダイエット協会　代表理事 齋藤好美</p>
-  <p>※本診断は医療行為ではありません。効果・結果には個人差があります。</p>
+  <p>※本相談会は医療行為ではありません。効果・結果には個人差があります。</p>
   <p>© Yoshimi Saito</p>
 </footer>
 
-<div class="sticky"><a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">診断を申し込む（先着6名・3,300円）</a></div>
+<div class="sticky"><a class="btn" href="https://1lejend.com/stepmail/kd.php?no=frfDpwgylT" target="_blank" rel="noopener">相談会に申し込む（先着6名・3,300円）</a></div>
 
 </body>
 </html>
